@@ -1,16 +1,18 @@
 """Write one text to the boss after oversleeping two hours.
 
-24 words by whitespace split (cap 25), 136 characters (cap 180): the alarm negotiation
-is the joke, and the coffee/dignity closer keeps it a believable
-flustered text rather than a stock alarm-did-not-go-off line.
+Revision: tightened to 22 words by whitespace split (cap 25), well
+under the 180-character cap. "We negotiated" makes the alarm a
+bargaining partner instead of a prop, and the coffee/dignity closer
+keeps it a believable flustered text rather than a stock
+alarm-did-not-go-off line.
 """
 
 import os
 
 LINE = (
-    "Sorry boss, I overslept two hours \u2014 my alarm went off, "
-    "I negotiated, and apparently I won. Leaving now, coffee in "
-    "hand, dignity pending."
+    "Sorry boss, I overslept two hours: my alarm rang, we "
+    "negotiated, and I won. Leaving now \u2014 coffee in hand, "
+    "dignity pending."
 )
 
 

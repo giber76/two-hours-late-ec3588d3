@@ -1,7 +1,8 @@
 # Two Hours Late, One Perfect Excuse
 
 A small program that writes one short text to the boss after oversleeping
-two hours (24 words) to `/output/entry.txt`.
+two hours (22 words: the alarm rang, they negotiated, the sleeper won,
+coffee in hand and dignity pending) to `/output/entry.txt`.
 
 Run: `python3 -P -s main.py`
 
